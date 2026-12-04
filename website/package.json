@@ -36,7 +36,7 @@
     "@resvg/resvg-js": "^2.6.2",
     "@types/react": "^19.0.0",
     "jpeg-js": "^0.4.4",
-    "satori": "^0.12.2",
+    "satori": "^0.33.5",
     "typescript": "~6.0.2"
   },
   "browserslist": {
